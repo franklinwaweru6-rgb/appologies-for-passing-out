@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Message ??</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+            overflow: hidden;
+        }
+
+        /* Floating Hearts Animation */
+        .heart {
+            position: absolute;
+            color: rgba(255, 107, 107, 0.4);
+            font-size: 20px;
+            animation: float 6s linear infinite;
+            z-index: 0;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+
+        .glass-card {
+            position: relative;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            padding: 40px;
+            width: 85%;
+            max-width: 400px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            z-index: 1;
+        }
+
+        h1 { color: #ff7675; font-weight: 300; margin-bottom: 10px; }
+        .emoji-header { font-size: 50px; margin-bottom: 20px; display: block; }
+        
+        p { 
+            line-height: 1.6; 
+            font-size: 1.1rem; 
+            color: #dfe6e9;
+            margin-bottom: 20px; 
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: linear-gradient(45deg, #ff7675, #d63031);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(214, 48, 49, 0.4);
+        }
+
+        .btn:hover { transform: scale(1.05); box-shadow: 0 6px 20px rgba(214, 48, 49, 0.6); }
+        
+        .footer-note { margin-top: 25px; font-size: 0.9rem; color: #b2bec3; }
+    </style>
+</head>
+<body>
+    <div class="heart" style="left: 10%; animation-delay: 0s;">??</div>
+    <div class="heart" style="left: 30%; animation-delay: 2s;">??</div>
+    <div class="heart" style="left: 70%; animation-delay: 4s;">??</div>
+    <div class="heart" style="left: 90%; animation-delay: 1s;">?</div>
+
+    <div class="glass-card">
+        <span class="emoji-header">????</span>
+        <h1>I'm So Sorry!</h1>
+        <p>
+            I know, I know... I turned into a <strong>sleepyhead</strong> right in the middle of our talk. ??
+        </p>
+        <p>
+            It’s never because I’m bored—you’re way too special for that. My brain just hit the "off" switch before I could say goodnight. ??
+        </p>
+        <p>Can we clear the air? I'd love to make it up to you. ?</p>
+        
+        <a href="https://wa.me/254XXXXXXXXX" class="btn">Wake me up? ??</a>
+        
+        <div class="footer-note">Built with ?? by a very sleepy coder.</div>
+    </div>
+</body>
+</html>
